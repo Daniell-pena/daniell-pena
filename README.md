@@ -1,94 +1,62 @@
-# Daniel Pena
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/skyline-dark.svg"><img src="img/skyline-light.svg" alt="Daniel Pena, full-stack developer in Miami. A city skyline where each building is one week of my GitHub contributions." width="100%"></picture>
 
-**Full-Stack Developer and AI Engineer** in Miami, FL. Bilingual, English and Spanish.
+<p align="center">Each building is one week of my year on GitHub.</p>
 
-Most recently I was a Full-Stack Developer at AlphaBrands, the company behind Mellow Fellow, where I worked on its online stores and its B2B wholesale platform.
+I build web apps, mobile apps and online stores, from the database to the last button. Most of it lives in private repos, so here is what it does and what it runs on.
 
-I'm also the founder of [Aesthiq](https://aesthiq.com), a small software studio. I design, build and ship whole products myself: web apps, iOS apps, marketplace apps for Jira and monday.com, data scrapers, games, and AI agents. More than 15 of them are live today.
+<p>
+<a href="https://danielpena.dev"><img src="https://img.shields.io/badge/Portfolio-1F7D61?style=flat-square" alt="Portfolio, danielpena.dev" height="28"></a>
+<a href="https://www.linkedin.com/in/daniel-pena-90834b255/"><img src="https://img.shields.io/badge/LinkedIn-1F6E78?style=flat-square" alt="LinkedIn profile" height="28"></a>
+<a href="https://apps.apple.com/us/app/id6835220960"><img src="https://img.shields.io/badge/Acento_on_the_App_Store-C9472F?style=flat-square&logo=apple&logoColor=white" alt="Acento on the App Store" height="28"></a>
+<a href="https://daniell-pena.itch.io/redline"><img src="https://img.shields.io/badge/Play_REDLINE-A86400?style=flat-square&logo=itchdotio&logoColor=white" alt="Play REDLINE on itch.io" height="28"></a>
+</p>
 
-I also publish my own Claude Code plugins and MCP servers, and I set up AI agents and automations for clients.
+## Stack
 
-## Where I've worked
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?perline=10&i=php%2Cwordpress%2Cnextjs%2Creact%2Cts%2Cjs%2Cpy%2Cnodejs%2Cgraphql%2Castro&theme=dark"><img src="https://skillicons.dev/icons?perline=10&i=php%2Cwordpress%2Cnextjs%2Creact%2Cts%2Cjs%2Cpy%2Cnodejs%2Cgraphql%2Castro&theme=light" alt="PHP, WordPress, Next.js, React, TypeScript, JavaScript, Python, Node.js, GraphQL, Astro"></picture>
 
-### AlphaBrands (Mellow Fellow), Full-Stack Developer
-*Remote, June 2025 to December 2026*
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?perline=10&i=tailwind%2Cthreejs%2Cmysql%2Cpostgres%2Csupabase%2Credis%2Ccloudflare%2Cgithubactions%2Cgit%2Cvercel&theme=dark"><img src="https://skillicons.dev/icons?perline=10&i=tailwind%2Cthreejs%2Cmysql%2Cpostgres%2Csupabase%2Credis%2Ccloudflare%2Cgithubactions%2Cgit%2Cvercel&theme=light" alt="Tailwind CSS, Three.js, MySQL, PostgreSQL, Supabase, Redis, Cloudflare, GitHub Actions, Git, Vercel"></picture>
 
-Online stores for Mellow Fellow, Cherried, Twenty One Cannabis, Off Grid and Red Lotus, for both shoppers and wholesale buyers. The code is in the company's private repos, so here is what I did:
+Also React Native, Expo, WooCommerce, Shopify, Stripe and Playwright.
 
-- **Headless store:** one of the main developers on the Mellow Fellow storefront, in Next.js on top of WooCommerce: product pages, cart, checkout with Authorize.net, sales tax with Avalara, 21+ age verification with Real ID, and subscriptions.
-- **Wholesale platform:** worked on a custom WooCommerce plugin with tiered pricing, promotions, bundles, saved carts, quotes, and sales orders with deposits and partial payments. Also the wholesale theme, with a dashboard for sales reps.
-- **ERP integration:** worked on the sync of orders, tax, refunds and inventory between WooCommerce and Acumatica.
-- **Cannabis and hemp compliance:** rules by state for products and shipping, and account approval for wholesale buyers.
-- **Brand sites:** custom WordPress themes, including a drinks site with a 3D can in Three.js.
-- **Tracking and marketing:** GA4 and Google Tag Manager with server-side purchase and refund events, Microsoft Clarity, Klaviyo, Yotpo loyalty, and A/B tests on cart and checkout.
-- **Migration and releases:** helped move Mellow Fellow from Shopify to WooCommerce, reviewed pull requests, and set up deploys to WP Engine with GitHub Actions.
+## My year in numbers
 
-**Stack:** PHP, WordPress, WooCommerce, Next.js, React, Faust.js, GraphQL (WPGraphQL, Apollo), Tailwind, Sage/Blade, ACF, MySQL, Acumatica, WP Engine
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/stats-dark.svg"><img src="img/stats-light.svg" alt="4,104 contributions from December 2025 to December 2026, 328 pull requests, 315 active days, 72 day best streak" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/trophies-dark.svg"><img src="img/trophies-light.svg" alt="Trophy shelf: GitHub achievements Pull Shark, Pair Extraordinaire and Quickdraw, Acento live on the App Store, 450 pull requests opened all time, 94 public and private repos" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/languages-dark.svg"><img src="img/languages-light.svg" alt="Repos by main language: JavaScript 25, TypeScript 17, Astro 8, HTML 7, CSS 7, Python 5, PHP 4" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/weekdays-dark.svg"><img src="img/weekdays-light.svg" alt="Contributions by weekday: Monday 627, Tuesday 717, Wednesday 691, Thursday 740, Friday 582, Saturday 280, Sunday 416" width="410"></picture>
+</p>
 
-### Influx Marketing, Web Developer
-*October 2024 to June 2025*
+## Things I built and own
 
-Built and maintained client websites in HTML, SCSS, JavaScript and PHP, working with the SEO team. Set up Meta Pixel tracking.
+### [Acento](https://apps.apple.com/us/app/id6835220960)
 
-### Daperk, E-commerce Specialist
-*November 2019 to October 2023*
+<a href="https://apps.apple.com/us/app/id6835220960"><img src="img/acento.png" alt="Three Acento screens: the score after reading a sentence, a mouth position lesson, and a chat with Luz, the in-app tutor" width="100%"></a>
 
-Built and ran Shopify and WooCommerce stores, with ads on Facebook, TikTok, Snapchat and Google. Moved a client's site from Joomla to WordPress and WooCommerce.
+An iPhone app that helps Spanish speakers with their English accent. You read a sentence out loud, get a score, and see which of 12 sounds give you away. Then you practice with lessons that show how the mouth moves, or talk it through with Luz, the tutor. Free for 7 days. Cancel before that and you pay nothing.
 
-### Freelance clients
+`React Native` `Expo` `Next.js` `RevenueCat`
 
-- **100 Coconuts:** a Node.js app that sends Shopify orders to their warehouse over SFTP and brings back tracking and inventory. Also Shopify landing pages and Klaviyo flows.
-- **Liscano Clinic:** a bilingual website in Astro for a Miami medspa, plus SEO.
+| Project | What it does |
+| :-- | :-- |
+| [LoyHQ](https://loyhq.com) | Loyalty platform for many businesses at once. Customers keep their card in Apple Wallet.<br>`Astro` `React` `TypeScript` `Postgres` `Drizzle` `Stripe` |
+| Jira apps | Three apps that connect Jira with Google Chat, Zoom Team Chat and Todoist. Each one has its own automated tests.<br>`Node.js` `Atlassian Forge` |
+| Dependency Chain | Links tasks across monday.com boards. Move one date and the dates after it move too.<br>`Node.js` `OAuth` `webhooks` |
+| [REDLINE](https://daniell-pena.itch.io/redline) | Arcade game you can play in the browser. [Read the code](https://github.com/Daniell-pena/redline).<br>`JavaScript` `HTML5 Canvas` |
+| [Storm damage reports](https://apify.com/daperk/storm-damage-hail-reports) | Scraper that turns public hail and storm reports into clean data.<br>`Node.js` `Apify` |
 
-## Acento, my iPhone app
+## Things I built for work and clients
 
-[![Acento on iPhone: your score, your practice path and a chat with Luz, the tutor](img/acento.png)](https://apps.apple.com/us/app/id6835220960)
+| What it is | What I did |
+| :-- | :-- |
+| Wholesale platform | Promotions, bundles, saved carts, quotes and a dashboard for sales reps. Top contributor to the code.<br>`PHP` `WooCommerce` `JavaScript` |
+| Headless store | Checkout, sales tax and purchase tracking sent from the server<br>`Next.js` `GraphQL` `WooCommerce` |
+| Store and ERP sync | Sales tax on orders, and refunds when a box ships incomplete<br>`PHP` `REST APIs` |
+| 3D product page | A 3D product can in the page hero, inside a custom theme<br>`Three.js` `WordPress` |
+| Warehouse connector | Sends Shopify orders to the warehouse, brings back tracking and stock<br>`Node.js` `SFTP` `Shopify API` |
+| Clinic website | Bilingual site that ranks on page one of Google for a treatment search<br>`Astro` `Tailwind CSS` |
 
-Acento helps Spanish speakers work on their accent in English. You read a sentence out loud and it gives you a score, shows which of 12 sounds give you away, and teaches each one with a moving mouth and drills that listen to you. You can also talk with Luz, the tutor inside the app, who answers out loud and shows you a more natural way to say it.
+I also helped move a full store from Shopify to WooCommerce, fixed subscription renewals, and set up deploys with GitHub Actions.
 
-**[Download Acento on the App Store](https://apps.apple.com/us/app/id6835220960).** Free for 7 days. Cancel before that and you pay nothing.
-
-## What I've shipped
-
-| Project | What it is | Built with |
-|---|---|---|
-| **Acento** (iOS) | [Accent coach for Spanish speakers](https://apps.apple.com/us/app/id6835220960), live on the App Store. Scores your voice sound by sound. | Expo, React Native, Next.js, RevenueCat |
-| **Jira apps** (Atlassian Forge) | Chat Bridge for Jira (Google Chat), PingRelay (Zoom Team Chat) and Todoist for Jira. Each one has 58 to 65 automated tests. | Atlassian Forge, Node.js, Jira REST API |
-| **Dependency Chain** (monday.com app) | Links tasks across boards and shifts dates on its own when a task moves. | OAuth, webhooks, monday code |
-| **Apify Store actors** | [App Store Scraper](https://apify.com/daperk/app-store-app-intel), [Hail and Storm Damage Reports](https://apify.com/daperk/storm-damage-hail-reports) (US, by county and address) and [Mexico DOF Scraper](https://apify.com/daperk/dof-mexico-scraper) (official gazette and exchange rates). Pay per result. | Node.js, web scraping |
-| **Ponme ahí** (iOS) | AI app that puts you into viral photo and video scenes. Submitted to the App Store. | Expo, React Native, RevenueCat |
-| **LoyHQ** | [loyhq.com](https://loyhq.com), a multi-tenant loyalty and rewards SaaS with white-label versions for clients. | Astro, TypeScript, Drizzle ORM, Stripe |
-| **Settle** (Shopify app, in development) | Helps wholesale sellers collect on net 30 terms: who owes you, what they paid, and who should not get another shipment. | TypeScript, Shopify |
-| **REDLINE** | [Neon arena shooter](https://daniell-pena.itch.io/redline) that runs in the browser. Source is [here](https://github.com/Daniell-pena/redline). | JavaScript, HTML5 Canvas |
-| **Fiebre de Brotes** | A farming game on Roblox, built in code and published through Open Cloud. | Luau, Rojo |
-| **Aesthiq** | [aesthiq.com](https://aesthiq.com), plus CRMs, client portals, Shopify pages, Klaviyo email flows and MCP servers on Cloudflare Workers for clients. | Astro, Cloudflare Workers, Shopify |
-
-## Open source here
-
-- [claude-log-doctor](https://github.com/Daniell-pena/claude-log-doctor): a log watchdog for Python services. It scans logs, asks Claude for a small fix, and only applies the safe ones on its own.
-- [claude-trading-signals](https://github.com/Daniell-pena/claude-trading-signals): structured trading signals from market data with the Anthropic SDK, tool use for typed output, prompt caching and a validation layer.
-- [reel-printer-9000](https://github.com/Daniell-pena/reel-printer-9000): a Claude Code plugin that turns raw phone clips into a finished Reel, TikTok or Short. Cuts on your voice, fixes HDR color, adds subtitles, windows and sounds, then checks the result. Docs in English and Spanish.
-- [redline](https://github.com/Daniell-pena/redline): the full source of the REDLINE browser game.
-
-## Tools I use
-
-- **Languages:** JavaScript, TypeScript, PHP, Python, SQL, HTML, CSS, SCSS, Luau
-- **Frontend:** React, Next.js, Astro, React Native, Expo, Tailwind, Three.js
-- **Backend:** Node.js, REST and GraphQL APIs, webhooks, OAuth, Cloudflare Workers, Supabase, Postgres, MySQL, Redis
-- **E-commerce:** WooCommerce, WordPress, Shopify, WPGraphQL, Faust.js, Authorize.net, Avalara, Acumatica ERP, Klaviyo, Yotpo, subscriptions, B2B pricing
-- **Analytics:** GA4, Google Tag Manager, Microsoft Clarity, Meta Pixel, Snapchat Pixel, A/B testing
-- **AI:** LLM apps, AI agents, MCP servers, Claude and OpenAI APIs, prompt engineering, RAG, evaluating model output, n8n automations
-- **Platforms:** Atlassian Forge, monday.com, Apify, App Store Connect, RevenueCat, Stripe, Vercel, Netlify, WP Engine
-- **Testing and delivery:** Playwright, unit tests, GitHub Actions, code review
-
-## Work with me
-
-I'm open to remote contract and full-time work, mainly full-stack, e-commerce, AI engineering and AI model evaluation.
-
-Email: contact@aesthiq.com
-
-LinkedIn: [daniel-pena](https://www.linkedin.com/in/daniel-pena-90834b255/)
-
----
-
-**En español:** Soy desarrollador full-stack e ingeniero de IA en Miami, y fundador de Aesthiq. De junio de 2025 a diciembre de 2026 trabajé en AlphaBrands (Mellow Fellow) con Next.js, PHP, WordPress, WooCommerce y el ERP Acumatica, en sus tiendas y en su plataforma de ventas al por mayor. Por mi cuenta construyo y lanzo productos completos: apps web, apps de iOS como [Acento](https://apps.apple.com/us/app/id6835220960), apps para Jira y monday.com, robots de datos en Apify, juegos y agentes de IA. Hablo inglés y español. Escríbeme a contact@aesthiq.com.
+Have a project or a role in mind? Write me on [LinkedIn](https://www.linkedin.com/in/daniel-pena-90834b255/) or see more at [danielpena.dev](https://danielpena.dev).
